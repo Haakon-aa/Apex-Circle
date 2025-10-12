@@ -37,6 +37,14 @@
             font-weight: 300;
             letter-spacing: 4px;
             color: #d4af37;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
         }
 
         .nav-links {
@@ -115,6 +123,15 @@
             margin-bottom: 1.5rem;
             color: #d4af37;
             animation: fadeInUp 1.5s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .hero-logo-icon {
+            width: 120px;
+            height: 120px;
         }
 
         .hero-subtitle {
@@ -473,6 +490,19 @@
             font-size: 0.85rem;
         }
 
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-logo-icon {
+            width: 50px;
+            height: 50px;
+        }
+
         @media (max-width: 768px) {
             .hero h1 {
                 font-size: 2.5rem;
@@ -499,19 +529,43 @@
 </head>
 <body>
     <nav class="nav">
-        <div class="logo">APEX CIRCLE</div>
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="95" stroke="url(#goldGradient)" stroke-width="3"/>
+                <path d="M70 130 L100 50 L130 130 M80 110 L120 110" stroke="url(#goldGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <defs>
+                    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#f4d03f;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+            </svg>
+            APEX CIRCLE
+        </div>
         <ul class="nav-links">
             <li><a href="#events">EVENTS</a></li>
             <li><a href="#concierge">CONCIERGE</a></li>
             <li><a href="#network">NETWORK</a></li>
             <li><a href="#membership">MEMBERSHIP</a></li>
-            <li><a href="#" class="login-btn">LOG IN</a></li>
+            <li><a href="#" class="login-btn">MEMBER ACCESS</a></li>
         </ul>
     </nav>
 
     <section class="hero">
         <div class="hero-content">
-            <h1>APEX CIRCLE</h1>
+            <h1>
+                <svg class="hero-logo-icon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="95" stroke="url(#goldGradientHero)" stroke-width="3"/>
+                    <path d="M70 130 L100 50 L130 130 M80 110 L120 110" stroke="url(#goldGradientHero)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <defs>
+                        <linearGradient id="goldGradientHero" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#f4d03f;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                APEX CIRCLE
+            </h1>
             <p class="hero-subtitle">PRIVATE MEMBERS CLUB</p>
             <p class="hero-tagline">Where Wealth Meets Wisdom</p>
             <a href="#membership" class="cta-button">REQUEST INVITATION</a>
@@ -569,6 +623,18 @@
 
     <footer class="footer">
         <div class="footer-content">
+            <div class="footer-logo">
+                <svg class="footer-logo-icon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="95" stroke="url(#goldGradientFooter)" stroke-width="3"/>
+                    <path d="M70 130 L100 50 L130 130 M80 110 L120 110" stroke="url(#goldGradientFooter)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <defs>
+                        <linearGradient id="goldGradientFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#f4d03f;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
             <p>APEX CIRCLE | PRIVATE MEMBERS CLUB</p>
             <p style="margin-top: 1rem;">For membership inquiries: membership@apexcircle.com</p>
             <p style="margin-top: 2rem; font-size: 0.75rem;">© 2025 Apex Circle. All rights reserved.</p>
